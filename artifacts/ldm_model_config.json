@@ -1,0 +1,11 @@
+{
+    "input_dim": 33,
+    "num_classes": 15,
+    "hidden_dim": 512,
+    "time_dim": 128,
+    "class_embedding_dim": 64,
+    "num_residual_blocks": 4,
+    "dropout": 0.1,
+    "diffusion_timesteps": 1000,
+    "architecture": "ClassConditionedResidualMLP"
+}

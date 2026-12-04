@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Virtual environments and secrets
+.venv/
+venv/
+.env
+.streamlit/secrets.toml
+
+# Raw and processed datasets - do not upload to GitHub
+data/*
+!data/.gitkeep
+
+# Local model storage
+models/*
+!models/.gitkeep
+
+# Keep required small inference artifacts in artifacts/
+# Exclude large training files and checkpoints
+artifacts/*.pt
+artifacts/*.pth
+artifacts/*.npy
+artifacts/*.npz
+
+# OS files
+.DS_Store
+Thumbs.db
