@@ -125,3 +125,13 @@ The project uses CIC-IDS2017 MachineLearningCSV data. The raw dataset is not inc
 ## Research integrity
 
 All reported metrics are based on saved project evaluation results. No unmeasured performance claims are made. Raw datasets and large training checkpoints are excluded from this repository.
+
+---
+
+## Live Application
+
+The Hybrid-PCA-LDM project is deployed using Streamlit Community Cloud.
+
+**Live Demo:** https://hybrid-pca-ldm-yogrkho9enckntzzwar9kn.streamlit.app/
+
+**Source Code:** https://github.com/Madhan6309/Hybrid-PCA-LDM
